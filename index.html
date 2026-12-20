@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-decor" aria-hidden="true">✦　♡　✧　🎀　✦　♡</div>
+  <nav class="topbar">
+    <a class="brand" href="#home">♡ birthday surprise</a>
+    <button id="musicBtn" class="music-btn" type="button" aria-label="Putar atau jeda musik">♫ Musik: OFF</button>
+  </nav>
+
+  <main>
+    <section id="home" class="screen hero">
+      <div class="hero-card">
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <div class="gift" aria-hidden="true"><span class="gift-bow">🎀</span><span>🎁</span></div>
+        <h1>Someone special<br><em>has a birthday!</em></h1>
+        <p class="lead">Ada kejutan kecil yang sudah disiapkan khusus untukmu.</p>
+        <button class="primary-btn" id="openGift" type="button">Buka Hadiahmu <span>♡</span></button>
+        <p class="tiny">Made with love, just for you</p>
+      </div>
+      <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">♡</span>
+    </section>
+
+    <section id="celebrate" class="screen section">
+      <p class="eyebrow">TODAY IS YOUR DAY</p>
+      <h2>Happy Birthday! <span>🎂</span></h2>
+      <p class="lead">Semoga hari ini dipenuhi tawa, cinta, dan hal-hal baik.</p>
+      <div class="cake-wrap">
+        <div class="flames" id="flames"><span>🔥</span><span>🔥</span><span>🔥</span></div>
+        <div class="candles"><i></i><i></i><i></i></div>
+        <div class="cake"><div class="icing"></div><div class="cake-line"></div></div>
+        <div class="plate"></div>
+      </div>
+      <button id="blowBtn" class="primary-btn" type="button">Tiup Lilinnya ✨</button>
+      <p id="wishResult" class="feedback" aria-live="polite">Buat satu permohonan, lalu tiup lilinnya!</p>
+      <button class="text-btn next-btn" data-next="memories" type="button">Lanjut ke kenangan ↓</button>
+    </section>
+
+    <section id="memories" class="screen section soft">
+      <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+      <h2>Memory Lane <span>📸</span></h2>
+      <p class="lead">Beberapa potongan cerita yang layak disimpan.</p>
+      <div class="gallery">
+        <figure class="polaroid tilt-left"><div class="photo photo-one">🌷</div><figcaption>Beautiful moments</figcaption></figure>
+        <figure class="polaroid tilt-right"><div class="photo photo-two">🌅</div><figcaption>Unforgettable days</figcaption></figure>
+        <figure class="polaroid tilt-left"><div class="photo photo-three">💗</div><figcaption>Little happiness</figcaption></figure>
+      </div>
+      <p class="hint">Ganti gambar contoh dengan foto sendiri di folder <b>images</b>.</p>
+      <button class="text-btn next-btn" data-next="letter" type="button">Ada surat untukmu ↓</button>
+    </section>
+
+    <section id="letter" class="screen section">
+      <p class="eyebrow">A MESSAGE FROM THE HEART</p>
+      <h2>A Letter for You <span>💌</span></h2>
+      <p class="lead">Ketuk amplopnya untuk membaca pesan kecil ini.</p>
+      <button id="envelopeBtn" class="envelope" type="button" aria-label="Buka surat">
+        <span class="envelope-heart">♥</span><span class="envelope-label">OPEN ME</span>
+      </button>
+      <article id="letterPaper" class="letter-paper" hidden>
+        <p>Untuk seseorang yang istimewa,</p>
+        <p>Selamat ulang tahun! Semoga setiap langkahmu dipenuhi kemudahan, kesehatan, kebahagiaan, dan orang-orang baik. Jangan lupa untuk selalu bangga pada dirimu sendiri. Terima kasih sudah menjadi pribadi yang luar biasa.</p>
+        <p>Semoga semua doa baikmu menemukan jalannya. Keep shining! ✨</p>
+        <p class="signature">With love, ♡</p>
+      </article>
+      <button class="text-btn next-btn" data-next="quiz" type="button">Lanjut, yuk ↓</button>
+    </section>
+
+    <section id="quiz" class="screen section soft">
+      <p class="eyebrow">A LITTLE FUN</p>
+      <h2>Birthday Mini Quiz <span>🎮</span></h2>
+      <p class="lead">Pilih jawaban yang paling tepat. Ini cuma kuis seru-seruan!</p>
+      <div class="quiz-card">
+        <p id="questionCount" class="eyebrow">PERTANYAAN 1 DARI 3</p>
+        <h3 id="question">Apa hadiah terbaik untuk hari ini?</h3>
+        <div id="answers" class="answers">
+          <button class="answer" type="button" data-answer="0">Kebahagiaan dan kesehatan</button>
+          <button class="answer" type="button" data-answer="1">Tugas tambahan 😭</button>
+          <button class="answer" type="button" data-answer="2">Alarm lebih pagi</button>
+        </div>
+        <p id="quizFeedback" class="feedback" aria-live="polite"></p>
+        <button id="nextQuestion" class="primary-btn" type="button" hidden>Lanjut</button>
+      </div>
+      <button class="text-btn next-btn" data-next="wishes" type="button">Lihat doa-doa baik ↓</button>
+    </section>
+
+    <section id="wishes" class="screen section">
+      <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+      <h2>Wishes for You <span>✨</span></h2>
+      <div class="wish-grid">
+        <div class="wish-card">🌼<b>Happiness</b><span>Semoga bahagia selalu menemukanmu.</span></div>
+        <div class="wish-card">🌿<b>Good Health</b><span>Semoga sehat dan kuat menjalani hari.</span></div>
+        <div class="wish-card">🌟<b>Success</b><span>Semoga cita-citamu satu per satu tercapai.</span></div>
+        <div class="wish-card">💗<b>More Love</b><span>Semoga selalu dikelilingi kasih sayang.</span></div>
+      </div>
+      <button class="text-btn next-btn" data-next="final" type="button">Satu kejutan terakhir ↓</button>
+    </section>
+
+    <section id="final" class="screen final-screen">
+      <div class="final-content">
+        <p class="eyebrow">ONE LAST SURPRISE</p>
+        <div class="final-icon">🎆</div>
+        <h2>May your dreams<br><em>come true!</em></h2>
+        <p class="lead">Selamat bertambah usia. Teruslah tumbuh, bersinar, dan menjadi versi terbaik dirimu.</p>
+        <button id="confettiBtn" class="primary-btn" type="button">Rayakan Sekali Lagi! 🎉</button>
+        <button id="replayBtn" class="text-btn" type="button">↻ Ulangi dari awal</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+  </audio>
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+  <footer>Made with ♡ for a special day</footer>
+  <script src="script.js"></script>
+</body>
+</html>
